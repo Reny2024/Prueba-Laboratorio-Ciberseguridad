@@ -1,0 +1,11 @@
+{
+  "name": "Clase-Ciberseguridad",
+  "build": { "dockerfile": "Dockerfile" },
+  "forwardPorts": [3333, 8025],
+  "portsAttributes": {
+    "3333": { 
+      "label": "Gophish UI", "onAutoForward": "openBrowser" },
+    "8025": { "label": "MailHog UI", "onAutoForward": "openBrowser" }
+  },
+ "postCreateCommand": "bash .devcontainer/setup.sh"
+}
